@@ -173,7 +173,7 @@ img {
   padding: 188px 0;
   max-width: 1440px;
   margin: 0 auto;
-  background: rgba(46, 47, 66, 0.7);
+  background-color: rgba(46, 47, 66, 0.7);
   background-image:
     linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
     url(../images/hero-bg.jpg);
@@ -284,7 +284,11 @@ img {
   width: calc((100% - 24px * 3) / 4);
 }
 .team-card-wrap {
-  padding: 32px 16px 8px;
+  padding: 32px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
 }
 .team-caption {
   font-weight: 500;
@@ -293,7 +297,6 @@ img {
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
-  padding-bottom: 8px;
 }
 .team-desc {
   font-size: 16px;
@@ -303,7 +306,6 @@ img {
 }
 
 .team-list-socials {
-  padding: 0 16px 32px;
   display: flex;
   justify-content: center;
   gap: 24px;
