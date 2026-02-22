@@ -62,6 +62,10 @@ img {
 /* #region Header */
 .page-header {
   border-bottom: 1px solid #e7e9fc;
+  box-shadow:
+    0 1px 6px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 2px 1px 0 rgba(46, 47, 66, 0.08);
 }
 .header-container {
   display: flex;
@@ -121,6 +125,7 @@ img {
   color: #2e2f42;
   display: block;
   padding: 24px 0;
+  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .nav-link:hover,
 .nav-link:focus {
@@ -134,7 +139,7 @@ img {
   content: "";
 
   position: absolute;
-  bottom: 0;
+  bottom: -1px;
 
   display: block;
   width: 100%;
@@ -154,6 +159,7 @@ img {
   color: #434455;
   display: block;
   padding: 24px 0;
+  transition: color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .contacts-link:hover,
 .contacts-link:focus {
@@ -203,6 +209,7 @@ img {
   justify-content: center;
   align-items: center;
   border: none;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .hero-btn:hover,
 .hero-btn:focus {
@@ -294,7 +301,8 @@ img {
   letter-spacing: 0.02em;
   text-align: center;
 }
-.team-icon-box {
+
+.team-list-socials {
   padding: 0 16px 32px;
   display: flex;
   justify-content: center;
@@ -308,6 +316,7 @@ img {
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .team-link:hover,
 .team-link:focus {
@@ -345,6 +354,7 @@ img {
 .portfolio-item {
   width: calc((100% - 24px * 2) / 3);
   overflow: hidden;
+  transition: box-shadow 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .portfolio-item:hover,
 .portfolio-item:focus {
@@ -399,6 +409,7 @@ img {
 }
 .footer-wrap {
   display: flex;
+  align-items: baseline;
 }
 .footer-wrapper {
   width: 264px;
@@ -436,6 +447,7 @@ img {
   display: flex;
   justify-content: center;
   align-items: center;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 .footer-solials-link:hover,
 .footer-solials-link:focus {
